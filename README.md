@@ -25,7 +25,7 @@ All workshop materials from the following events will be uploaded to this reposi
 
 ### ALMA Data Reduction
 >✦ Workshop [program](docs/UdeC_program.pdf) <br>
- ✦ Data reduction [guidelines](https://github.com/cornil-baiotto/Observing-Tutorials/blob/main/casa_almadr_2026v2.pdf)
+ ✦ Data reduction [guidelines](https://github.com/cornil-baiotto/Observing-Tutorials/tree/main/docs/casa_almadr_2026v2.pdf)
 
 >3.1. Getting Started with CASA <br>
  3.2. Restoring Calibrated uv-Products <br>
