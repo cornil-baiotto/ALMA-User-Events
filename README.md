@@ -9,7 +9,7 @@ All workshop materials from the following events will be uploaded to this reposi
 
 (★) Workshops funded by NRAO/[NAASC](https://science.nrao.edu/facilities/alma/ambassadors-program).
 
-<img src="./docs/ALMAcube.gif" alt="ALMA spectral line cube animation" width="200"/>
+<img src="./docs/assets/ALMAcube.gif" alt="ALMA spectral line cube animation" width="200"/>
 
 ### Introduction
 >1.1. Basics of Radio Interferometry [[slides](docs/1.1_Basics-of-Radio-Interferometry.pdf)] <br>
@@ -24,7 +24,7 @@ All workshop materials from the following events will be uploaded to this reposi
  2.6. Observing Tool (OT) [[slides](docs/2.6_ALMA-Observing-Tool.pdf)]
 
 ### ALMA Data Reduction
->✦ Workshop [program](docs/UdeC_program.pdf) <br>
+>✦ Workshop [program](docs/assets/UdeC_program.pdf) <br>
  ✦ Data reduction [guidelines](https://github.com/cornil-baiotto/Observing-Tutorials/tree/main/docs/casa_almadr_2026v2.pdf)
 
 >3.1. Getting Started with CASA <br>
