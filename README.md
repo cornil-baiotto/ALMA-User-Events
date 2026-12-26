@@ -7,7 +7,8 @@ All workshop materials from the following events will be uploaded to this reposi
 >- ALMA Data Reduction<sup>★</sup>, [Universidad de Concepción](https://science.nrao.edu/facilities/alma/naasc-workshops/nrao-dr-concepcion26) (UdeC), October 22-23, 2026
 >- Introduction to ALMA and CARTA, [II CLASTROEx](https://sites.google.com/view/clastroex2026/home) (UTFSM), November 23, 2026
 
-(★) Workshops funded by NRAO/[NAASC](https://science.nrao.edu/facilities/alma/ambassadors-program).
+(★) Workshops funded by NRAO/[NAASC](https://science.nrao.edu/facilities/alma/ambassadors-program). <br>
+<sub> Note: NRAO webpages are temporarily offline for IT security updates. </sub>
 
 <img src="./docs/assets/ALMAcube.gif" alt="ALMA spectral line cube animation" width="200"/>
 
